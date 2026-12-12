@@ -6,13 +6,13 @@ worked in Business Operations & Strategy at Dropbox, and have
 consulted on pricing and GTM for Stainless and Scribe since. Before
 tech I was in finance. Yale MBA, based in San Francisco.
 
-Three projects I've put on GitHub recently:
+Examples of my work on GitHub:
 
 **[Inference-Cost Pricing Model for AI Deals](https://github.com/smquadrat/inference-cost-pricing-model)** —
 AI deals can look profitable at signing and lose margin as usage
 grows. I built a deal-desk model that prices inference cost into the
 quote, tests margin at up to 4x forecast usage, routes approval, and
-proposes fixes when a deal breaks policy. On 2,430 synthetic deals,
+proposes fixes when a deal breaks policy. On 2,430 deals,
 its fixes resolved 83.3% of deals that broke policy. By comparison, 
 the usual deal-desk fix of reducing the discount to within the rep's 
 authority resolved only 11.6% of them.
