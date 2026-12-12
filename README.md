@@ -13,9 +13,9 @@ AI deals can look profitable at signing and lose margin as usage
 grows. I built a deal-desk model that prices inference cost into the
 quote, tests margin at up to 4x forecast usage, routes approval, and
 proposes fixes when a deal breaks policy. On 2,430 synthetic deals,
-its fixes resolved 83.3% of deals that broke policy. The usual
-deal-desk fix — pulling the discount back within the rep's authority
-— resolved only 11.6%.
+its fixes resolved 83.3% of deals that broke policy. By comparison, 
+the usual deal-desk fix of reducing the discount to within the rep's 
+authority resolved only 11.6% of them.
 
 **[AI Lead Router Evaluation Harness](https://github.com/smquadrat/ai-lead-router-eval)** —
 I built this to decide whether an AI lead router was ready to launch.
