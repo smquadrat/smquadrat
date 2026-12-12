@@ -1,8 +1,8 @@
-I'm a senior Strategy & Operations leader. I partner with founders
+I'm a senior Strategy & Operations leader that partners with founders
 and executives to turn strategy into execution — pricing, GTM, funnel
 and operating cadence — combining executive judgment with hands-on
 data, modelling and AI work. I led Strategy & Operations at WorkOS,
-worked in Business Operations & Strategy at Dropbox, and have
+worked in Business Operations & Strategy at Dropbox and have
 consulted on pricing and GTM for Stainless and Scribe since. Before
 tech I was in finance. Yale MBA, based in San Francisco.
 
