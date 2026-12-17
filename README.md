@@ -35,11 +35,4 @@ optimizes rep moves and lead routing. At full ramp it lifted
 projected ARR 14.2%, against 9.6% for the coverage-based rule most
 teams use.
 
-A recurring theme in my work is making sense of complicated systems.
-One example outside GTM is a live SPX risk system that I designed
-and now publish every afternoon. It aims to achieve a superior
-Sharpe ratio by setting optimal market exposure levels. It was
-developed through heavy backtesting across volatility, credit,
-bond-market and positioning data.
-
 LinkedIn: [linkedin.com/in/sebastianquadrat](https://www.linkedin.com/in/sebastianquadrat) · smquadrat@gmail.com
