@@ -6,7 +6,7 @@ worked in Business Operations & Strategy at Dropbox and have
 consulted on pricing and GTM for Stainless and Scribe since. Before
 tech I was in finance. Yale MBA, based in San Francisco.
 
-I also write about how AI is changing the way companies are built and run at [smquadrat.github.io](https://smquadrat.github.io/).
+I also write about how AI is changing the way companies are built and run at [sebastianquadrat.com](https://sebastianquadrat.com/).
 
 Examples of my work on GitHub:
 
