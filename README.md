@@ -1,49 +1,13 @@
-I'm a senior Strategy & Operations leader that partners with founders
-and executives to turn strategy into execution — pricing, GTM, funnel
-and operating cadence — combining executive judgment with hands-on
-data, modelling and AI work. I led Strategy & Operations at WorkOS,
-worked in Business Operations & Strategy at Dropbox and have
-consulted on pricing and GTM for Stainless and Scribe since. Before
-tech I was in finance. Yale MBA, based in San Francisco.
+I'm a strategy and operations leader who works with founders and executives on pricing, go-to-market, funnel and operating cadence. I pair executive judgment with hands-on data, modelling and AI work. I was Head of Business Operations and Strategy at WorkOS, where I reported to the COO. Before that I worked on the Business Operations and Strategy team at Dropbox. Since then I have consulted on pricing and GTM for Stainless and Scribe. Before tech I worked in investment banking and equity research. Yale MBA, based in San Francisco.
 
-I also write about how AI is changing the way companies are built and run at [sebastianquadrat.com](https://sebastianquadrat.com/).
+I write about how AI is changing the way companies are built and run at [sebastianquadrat.com](https://sebastianquadrat.com/). The four models below supply the worked examples in those essays.
 
-Examples of my work on GitHub:
+**[Inference-Cost Pricing Model for AI Deals](https://github.com/smquadrat/inference-cost-pricing-model)**: AI deals can look profitable at signing and lose margin as usage grows. This deal-desk model prices inference cost into the quote, tests margin at up to 4x forecast usage, routes approval and proposes fixes when a deal breaks policy. On 2,430 synthetic deals its fixes resolved 83.3% of the deals that broke policy, against 11.6% for the usual fix of pulling the discount back within the rep's authority. The essay [Cheap tokens change who wins](https://sebastianquadrat.com/writing/cheap-tokens-change-who-wins/) draws on it.
 
-**[Inference-Cost Pricing Model for AI Deals](https://github.com/smquadrat/inference-cost-pricing-model)** —
-AI deals can look profitable at signing and lose margin as usage
-grows. I built a deal-desk model that prices inference cost into the
-quote, tests margin at up to 4x forecast usage, routes approval, and
-proposes fixes when a deal breaks policy. On 2,430 deals,
-its fixes resolved 83.3% of deals that broke policy. By comparison, 
-the usual deal-desk fix of reducing the discount to within the rep's 
-authority resolved only 11.6% of them.
+**[Unit Pricing & Value Check Model](https://github.com/smquadrat/unit-pricing-model)**: When software does the work, a seat count stops tracking what the buyer gets. I rebuilt the pricing and ROI model I made for Stainless with synthetic prices, so buyers and sellers can enter their own inputs. It quotes in a unit the buyer already counts, values the hours the buyer would otherwise spend and flags any price above half of the savings the buyer can verify. On 1,000 synthetic buyers whose savings come from the work, per-SDK pricing left 30.5% of buyers paying out of line with their savings, against 41.3% for seats. A traffic layer cut that to 21.4%. The essay [When AI does the work, price the work](https://sebastianquadrat.com/writing/when-ai-does-the-work-price-the-work/) draws on it.
 
-**[Unit Pricing & Value Check Model](https://github.com/smquadrat/unit-pricing-model)** —
-When software does the work, a seat count stops tracking what the
-buyer gets. I rebuilt the pricing and ROI model I made for Stainless,
-using synthetic prices, so buyers and sellers can enter their own
-inputs. It quotes in a unit the buyer already counts, values the hours
-the buyer would otherwise spend and flags any price above half of the
-savings the buyer can verify. On 1,000 synthetic buyers whose savings
-come from the work rather than from headcount, per-SDK pricing left
-30.5% of buyers paying out of line with their savings, against 41.3%
-for seats. A traffic layer cut that to 21.4%.
+**[Sales Capacity & Territory Planning Model](https://github.com/smquadrat/sales-capacity-territory-planning)**: This model decides which territories should gain or lose sales reps next quarter without adding headcount. It diagnoses funnel conversion, lead quality and territory load in SQL, then optimizes rep moves and lead routing. Once moved reps are fully ramped, it lifts projected ARR 14.2% on the synthetic company, against 9.6% for the coverage-based rule most teams use. The essay [AI can show your sales team where its time changes the outcome](https://sebastianquadrat.com/writing/ai-shows-where-sales-time-changes-the-outcome/) draws on it.
 
-**[Sales Capacity & Territory Planning Model](https://github.com/smquadrat/sales-capacity-territory-planning)** —
-this model decides which territories should gain or lose sales reps
-next quarter, without increasing total headcount. It diagnoses
-funnel conversion, lead quality and territory load in SQL, then
-optimizes rep moves and lead routing. At full ramp it lifted
-projected ARR 14.2%, against 9.6% for the coverage-based rule most
-teams use.
+**[AI Lead Router Evaluation Harness](https://github.com/smquadrat/ai-lead-router-eval)**: I built this to decide whether an AI lead router is ready to launch. It scores rules, a local model and a hybrid against a written routing policy on held-out leads, including security and legal requests where a miss is costly. The hybrid routed 37 of 40 correctly, against 34 for hand-tuned rules and 25 for CRM headcount rules. It ignored all 27 prompt-injection attempts but still missed the launch bar by one lead. The essay [AI agents are only as safe as the company running them](https://sebastianquadrat.com/writing/ai-agents-only-as-safe-as-the-company/) draws on it.
 
-**[AI Lead Router Evaluation Harness](https://github.com/smquadrat/ai-lead-router-eval)** —
-I built this to decide whether an AI lead router was ready to launch.
-It scores rules, a local model and a hybrid against a written routing
-policy on held-out leads, including security and legal requests
-where a miss is costly. The hybrid routed 37 of 40 correctly, ahead
-of hand-tuned rules at 34 and CRM headcount rules at 25, and blocked
-all 27 manipulation attempts.
-
-LinkedIn: [linkedin.com/in/sebastianquadrat](https://www.linkedin.com/in/sebastianquadrat) · smquadrat@gmail.com
+[LinkedIn](https://www.linkedin.com/in/sebastianquadrat) · smquadrat@gmail.com
