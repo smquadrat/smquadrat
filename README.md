@@ -1,6 +1,10 @@
 ## Background
 
-I'm a strategy and operations leader who pairs executive judgment with hands-on Python, SQL and financial modeling across pricing, go-to-market, revenue operations, and operating cadence. At Series B startup WorkOS, I served in Business Operations (functional Head of Business Strategy), reporting directly to the COO and owning company operating metrics and financials for every board deck. Since WorkOS, I have advised Series A/B software companies Stainless (later acquired by Anthropic) and Scribe on pricing and GTM. Before WorkOS, I was a Business Strategy Manager at Dropbox from late-stage private scale through its 2018 IPO. Earlier, I worked as an investment banking Associate (Merrill Lynch, Deutsche Bank) and in equity research in Tokyo. Yale MBA, based in San Francisco.
+I'm a strategy and operations leader who pairs executive judgment with hands-on Python, SQL and financial modeling across pricing, go-to-market, revenue operations and operating cadence. 
+
+At WorkOS, then a Series B startup, I reported to the COO. I built and executed the go-to-market strategy, led the effort to win AI companies as customers and owned the operating metrics and financials in every board deck. WorkOS won top frontier AI labs as customers. At Dropbox, from late-stage private scale through its 2018 IPO, I led a jobs-to-be-done study for the co-founders, contributed pricing analysis that helped inform the 2017 split of the Dropbox Business plan into Standard and Advanced and ran weekly S-1 metric sessions.
+
+I have also consulted for Stainless (later acquired by Anthropic) on pricing and for Scribe on go-to-market. Earlier, I worked in investment banking at Merrill Lynch and Deutsche Bank and in equity research in Tokyo. I have an MBA from Yale and am based in San Francisco.
 
 ## Independent research
 
