@@ -1,6 +1,6 @@
 ## Background
 
-I work in strategy and operations on pricing, go-to-market and operating cadence. I do the analysis myself in Python, SQL and financial models.
+I work in strategy and operations on pricing, go-to-market and operating cadence. I build the models behind that work in Python, SQL and Excel.
 
 At WorkOS, then a Series B startup, I reported to the COO. With the COO, I built and executed the go-to-market strategy, centered on AI companies as customers. I prioritized key accounts including OpenAI and Anthropic, both later announced as customers. I also built customer pricing calculators and a build-versus-buy model that sales tailored to each customer. I owned the operating metrics and financials in every board deck. At Dropbox, from late-stage private scale through its 2018 IPO, I led a 15-person jobs-to-be-done and willingness-to-pay study that helped make the case for buying HelloSign, developed the pricing analysis that informed the 2017 split of the Dropbox Business plan into Standard and Advanced and contributed to key parts of its S-1, including weekly metric sessions I ran. After Dropbox, I co-founded a fintech startup and led product.
 
